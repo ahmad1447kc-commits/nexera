@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Sexual Health",
+    "slug": "sexual-health",
+    "description": "Peptides are studied for their impact on vascular function and hormonal balance, essential elements of sexual vitality. Research explores their potential to enhance circulation, support libido, and promote overall sexual wellness.",
+    "image": "/assets/categories/sexual-health.png"
+  },
+  {
+    "id": 2,
+    "name": "Immunity",
+    "slug": "immunity",
+    "description": "Peptides are investigated for their role in immunomodulation, helping to fine-tune the body's defensive response. Research explores their potential to support innate and adaptive immunity, enhancing the body's resilience.",
+    "image": "/assets/categories/immunity.png"
+  },
+  {
+    "id": 3,
+    "name": "Weight Management",
+    "slug": "weight-management",
+    "description": "Peptides are studied for their role in metabolic regulation and appetite control. Research explores their potential to support healthy weight management through enhanced fat metabolism and energy balance.",
+    "image": "/assets/categories/weight-management.png"
+  },
+  {
+    "id": 4,
+    "name": "Hormone Optimization",
+    "slug": "hormone-optimization",
+    "description": "Peptides are critical signaling molecules studied for their role in modulating the endocrine system. Research explores their potential to support balanced hormonal release, impacting sleep quality, metabolism, and vitality.",
+    "image": "/assets/categories/hormone-optimization.png"
+  },
+  {
+    "id": 5,
+    "name": "Cognitive Health",
+    "slug": "cognitive-health",
+    "description": "Peptides are investigated for their potential to cross the blood-brain barrier, supporting neuroprotection and synaptic function. Research explores their role in enhancing focus, memory, and overall brain metabolic health.",
+    "image": "/assets/categories/cognative-health.png"
+  },
+  {
+    "id": 6,
+    "name": "Digestive Health",
+    "slug": "digestive-health",
+    "description": "Peptides are studied for their role in gut barrier function and microbiome balance. Research explores their potential to support digestive wellness, nutrient absorption, and overall gastrointestinal health.",
+    "image": "/assets/categories/digestive-health.png"
+  },
+  {
+    "id": 7,
+    "name": "Anti-Aging",
+    "slug": "anti-aging",
+    "description": "Peptides are studied for their role in cellular regeneration, DNA repair, and telomere maintenance. Research explores their potential to mitigate age-related decline, support tissue vitality, and enhance overall healthspan.",
+    "image": "/assets/categories/weight-management.png"
+  }
+]
